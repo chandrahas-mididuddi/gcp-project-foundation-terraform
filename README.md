@@ -49,7 +49,7 @@ Required Google Cloud APIs: cloudresourcemanager.googleapis.com, serviceusage.go
 
 ## Setup
 
-git clone https://github.com/chandrahas748812-cmyk/gcp-project-foundation-terraform.git
+git clone https://github.com/chandrahas-mididuddi/gcp-project-foundation-terraform.git
 cd gcp-project-foundation-terraform
 cp terraform.tfvars.example terraform.tfvars
 (edit terraform.tfvars with YOUR project_id, folder_id, billing_account)
